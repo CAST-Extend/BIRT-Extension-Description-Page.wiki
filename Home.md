@@ -34,11 +34,11 @@ The following table gives list of CAST AIP configuration where Extension has be
 * CAST AIP Release: 7.3.x Where X>=7.3.6
 * Has previously worked: Yes
 * In Version of Extension: 1.1 version (current)
-***
+---
 * CAST AIP Release: 8.x
 * Has previously worked: Yes
 * In Version of Extension: 1.1 version (current)
-***
+---
 * CAST AIP Release: Quality Rules
 * Has previously worked: No
 * In Version of Extension: 1.1 version (current)
