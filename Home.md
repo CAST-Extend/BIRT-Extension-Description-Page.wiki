@@ -130,34 +130,28 @@ Description: BIRT Dataset
 ## 5.3 Links
 Please indicate below the specific links highlighted by the Extension in case of extension of technology coverage.
 
-Source: Birt Dataset
-
-Link type: useSelect
-
-Target: Database Table
-
-Example:
+* Source: Birt Dataset
+* Link type: useSelect
+* Target: Database Table
+* Example: none
 
 ---
 
-Source: Birt Dataset
-
-Link type: useUpdate
-
-Target: Database Table
+* Source: Birt Dataset
+* Link type: useUpdate
+* Target: Database Table
 
 ---
 
-
-Source: Birt Dataset
-Link type: useInsert
-Target: Database Table
+* Source: Birt Dataset
+* Link type: useInsert
+* Target: Database Table
 
 ---
  
-Source: Birt Dataset
-Link type: useDelete
-Target: Database Table
+* Source: Birt Dataset
+* Link type: useDelete
+* Target: Database Table
  
 ## 5.4 Quality Rules
 No Quality Rules are available for this Extension
