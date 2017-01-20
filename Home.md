@@ -134,21 +134,28 @@ Please indicate below the specific links highlighted by the Extension in case o
 * Link type: useSelect
 * Target: Database Table
 * Example: none
+
 ---
+
 * Source: Birt Dataset
 * Link type: useUpdate
 * Target: Database Table
 * Example: none
+
 ---
+
 * Source: Birt Dataset
 * Link type: useInsert
 * Target: Database Table
+* Example: none
+
 ---
+
 * Source: Birt Dataset
 * Link type: useDelete
 * Target: Database Table
 * Example: none
- 
+
 ## 5.4 Quality Rules
 No Quality Rules are available for this Extension
 
