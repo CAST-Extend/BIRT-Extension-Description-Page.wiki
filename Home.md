@@ -31,37 +31,21 @@ The list below indicates the current version of Extension and history of version
 ## 2.1 CAST AIP Compatibility
 The following table gives list of CAST AIP configuration where Extension has been implemented: 
 
-* CAST AIP Release: 7.3.x Where X>=7.3.6
-* Has previously worked: Yes
-* In Version of Extension: 1.1 version (current)
-
----
-
-* CAST AIP Release: 8.x
-* Has previously worked: Yes
-* In Version of Extension: 1.1 version (current)
-
----
-
-* CAST AIP Release: Quality Rules
-* Has previously worked: No
-* In Version of Extension: 1.1 version (current)
+|CAST AIP Release   | Has previously worked |  In version of Extension |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| 7.3.x Where X>=7.3.6  | Yes   | Current version (V1.1)   |
+| 8.x   | Yes   | Current version (V1.1)   |
+| Quality Rules   | No   | 
 
 ## 2.2 Other Technology Compatibility
 No additional information is available
 
 ## 2.3 Recent Implementation
-* Date: April 2011
-* CAST Version: 7.0.x
-* Extension Version: V1.0
-* Key notes: raised an interest: Infosys (TBC), Michelin (see FR PS)
 
----
-
-* Date: September 2016
-* CAST Version: 7.3x, 8.x
-* Extension Version: V1.1
-* Key notes: 1.1 version (current)
+| Date   | CAST version |  Extension version | Key notes   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| April 2011   | 7.0.x   | V1.0  | raised an interest: Infosys (TBC), Michelin (see FR PS)   |
+| September 2016   | 7.3x, 8.x   | V1.1   | 1.1 version (current)   |
 
 # 3. Prerequisites & Installation
 ## 3.1 Prerequisites
@@ -130,31 +114,12 @@ Description: BIRT Dataset
 ## 5.3 Links
 Please indicate below the specific links highlighted by the Extension in case of extension of technology coverage.
 
-* Source: Birt Dataset
-* Link type: useSelect
-* Target: Database Table
-* Example: none
-
----
-
-* Source: Birt Dataset
-* Link type: useUpdate
-* Target: Database Table
-* Example: none
-
----
-
-* Source: Birt Dataset
-* Link type: useInsert
-* Target: Database Table
-* Example: none
-
----
-
-* Source: Birt Dataset
-* Link type: useDelete
-* Target: Database Table
-* Example: none
+| Source   | Link Type |  Target | Example   |
+| ------------- | ----------------- |  ------------------ | -------------   |
+| Birt Dataset   | useSelect   | Database Table   |    |
+| Birt Dataset   | useUpdate   | Database Table   |    |
+| Birt Dataset   | useInsert   | Database Table   |    |
+| Birt Dataset   | useDelete   | Database Table   |    |
 
 ## 5.4 Quality Rules
 No Quality Rules are available for this Extension
