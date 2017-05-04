@@ -40,13 +40,6 @@ The following table gives list of CAST AIP configuration where Extension has be
 ## 2.2 Other Technology Compatibility
 No additional information is available
 
-## 2.3 Recent Implementation
-
-| Date   | CAST version |  Extension version | Key notes   |
-| ------------- | ----------------- |  ------------------ | -------------   |
-| April 2011   | 7.0.x   | V1.0  | raised an interest: Infosys (TBC), Michelin (see FR PS)   |
-| September 2016   | 7.3x, 8.x   | V1.1   | 1.1 version (current)   |
-
 # 3. Prerequisites & Installation
 ## 3.1 Prerequisites
 The following table gives the complete list of technical prerequisites to be met before installing the Extension:
