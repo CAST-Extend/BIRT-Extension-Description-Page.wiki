@@ -22,7 +22,7 @@ The Extension should be used in the following situation:
 
 ### Version: 1.1.1
 * Date: 14-Jan-2020   
-* Key Notes: Fix the issue in plugin.nuspec : version number must has 3 digits.   
+* Key Notes: Fix the issue in plugin.nuspec : version number must have 3 digits.   
 
 ## 1.2 Use Cases
 * Technology: BIRT Reports
