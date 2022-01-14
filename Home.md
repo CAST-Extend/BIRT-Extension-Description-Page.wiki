@@ -38,10 +38,10 @@ The Extension should be used in the following situation:
 The following table gives list of CAST AIP configuration where Extension has been implemented: 
 
 |CAST AIP Release   | Has previously worked |  In version of Extension |
-| ------------- | ----------------- |  ------------------ | -------------   |
+| ------------- | ----------------- |  ------------------ |
 | 7.3.x Where X>=7.3.6  | Yes   | Current version (V1.1)   |
-| 8.x   | Yes   | Current version (V1.1)   |
-| Quality Rules   | No   | 
+| 8.3.x                 | Yes   | Current version (V1.1)   |
+| Quality Rules         | No   |                           |
 
 ## 2.2 Other Technology Compatibility
 No additional information is available
@@ -101,7 +101,7 @@ Not applicable
 No additional information is available
 
 # 5. What results can be expected
-Once the analysis/snapshot generation has completed. The following objects, links will be available in CAST Enlighten/TCC.
+Once the analysis/snapshot generation has completed. The following objects, links will be available in Enlighten/TCC.
 
 ## 5.1 Outputs
 No additional information is available
@@ -113,7 +113,7 @@ Description: BIRT Dataset
 ## 5.3 Links
 Please indicate below the specific links highlighted by the Extension in case of extension of technology coverage.
 
-| Source   | Link Type |  Target | Example   |
+| Source        | Link Type         |  Target             | Example   |
 | ------------- | ----------------- |  ------------------ | -------------   |
 | Birt Dataset   | useSelect   | Database Table   |    |
 | Birt Dataset   | useUpdate   | Database Table   |    |
