@@ -16,10 +16,13 @@ The Extension should be used in the following situation:
 * The Extension is a UA. Since it is a UA/UI, the Extension is intended to extend the technology coverage of CAST AIP for the following technology: Business Intelligence and Reporting Tools (BIRT)
 
 ## 1.1 Version
-The list below indicates the current version of Extension and history of versions.
-* Version: 1.1
-* Date: 15-Sep-2016
-* Key Notes: Current version
+### Version: 1.1  
+* Date: 15-Sep-2016   
+* Key Notes: First version published on Extend   
+
+### Version: 1.1.1
+* Date: 14-Jan-2020   
+* Key Notes: Fix the issue in plugin.nuspec : version number must has 3 digits.   
 
 ## 1.2 Use Cases
 * Technology: BIRT Reports
